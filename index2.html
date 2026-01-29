@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Roots</title>
+
+  <style>
+    .page-title {
+      background-color: skyblue;
+      color: black;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      padding: 15px;
+    }
+
+    .container {
+      display: flex;
+      width: 100%;
+    }
+
+    article {
+      padding: 20px;
+      width: 70%;
+      background-color: #f1f1f1;
+      min-height: 300px;
+    }
+
+    .sidebar {
+      width: 30%;
+      background: #ccc;
+      padding: 20px;
+    }
+
+    .sidebar ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .sidebar ul li a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: black;
+    }
+
+    .sidebar ul li a:hover {
+      background: #ddd;
+    }
+
+    ul.nav {
+      display: flex;
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      background-color: blue;
+    }
+
+    ul.nav li a {
+      display: block;
+      color: white;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+
+    ul.nav li a:hover {
+      background-color: skyblue;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #f9f9f9;
+      min-width: 180px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      z-index: 1000;
+    }
+
+    .dropdown-content a {
+      color: #333;
+      padding: 12px 16px;
+      display: block;
+      text-decoration: none;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #ddd;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    header {
+      background-color: blue;
+      padding: 5px;
+      text-align: center;
+      color: white;
+    }
+
+    footer {
+      background-color: green;
+      padding: 5px;
+      text-align: center;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="page-title">Creative Roots</div>
+
+<header>
+  <h2>SDIHS</h2>
+  <h3 style="font-size:18px;">Santo Domingo Integrated High School</h3>
+</header>
+
+<ul class="nav">
+  <li class="dropdown">
+    <a href="#">Home</a>
+    <div class="dropdown-content">
+      <a href="#" onclick="loadContent('home')">Refresh</a>
+      <a href="#" onclick="loadContent('mission')">Mission</a>
+      <a href="#" onclick="loadContent('vision')">Vision</a>
+    </div>
+  </li>
+  <li><a href="#" onclick="loadContent('assessment')">Assessment</a></li>
+  <li><a href="#" onclick="loadContent('references')">References</a></li>
+  <li class="dropdown">
+    <a href="#">About</a>
+    <div class="dropdown-content">
+      <a href="#" onclick="loadContent('members')">Members</a>
+      <a href="#" onclick="loadContent('questions')">Questions</a>
+    </div>
+  </li>
+</ul>
+
+<section>
+  <div class="container">
+    <nav class="sidebar">
+      <ul>
+        <li><a href="#" onclick="loadContent('citizenship')">Digital Citizenship</a></li>
+        <li><a href="#" onclick="loadContent('etiquette')">Digital Etiquette</a></li>
+        <li><a href="#" onclick="loadContent('law')">Digital Law</a></li>
+        <li><a href="#" onclick="loadContent('rights')">Digital Rights and Responsibilities</a></li>
+        <li><a href="#" onclick="loadContent('health')">Digital Health and Wellness</a></li>
+        <li><a href="#" onclick="loadContent('security')">Digital Security</a></li>
+        <li><a href="#" onclick="loadContent('identity')">Digital Identity</a></li>
+        <li><a href="#" onclick="loadContent('active')">Active Digital Footprints</a></li>
+        <li><a href="#" onclick="loadContent('passive')">Passive Digital Footprints</a></li>
+      </ul>
+    </nav>
+
+    <article id="content">
+      <h1>Welcome to the Digital World</h1>
+      <p>Explore the various topics and learn about the digital world.</p>
+    </article>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; FOURTH YEAR STUDENTS BY G-10 PULAG</p>
+</footer>
+
+<script>
+  function loadContent(section) {
+    const content = document.getElementById("content");
+
+    const data = {
+      home: `
+        <h1>Welcome to the Digital World</h1>
+        <p>Explore the various topics and learn about the digital world.</p>
+      `,
+      mission: `
+        <h2>Mission</h2>
+        <p>
+          To provide students with knowledge and awareness about digital citizenship,
+          responsibility, and safety, empowering them to use technology wisely,
+          ethically, and creatively.
+        </p>
+      `,
+      vision: `
+        <h2>Vision</h2>
+        <p>
+          We envision a generation of learners who are digitally literate,
+          responsible, and respectful, capable of contributing positively
+          to society through technology.
+        </p>
+      `,
+      assessment: `
+        <h2>Assessment</h2>
+        <p>
+          The assessment evaluates students’ understanding of digital citizenship,
+          online safety, digital rights, and responsibilities, and their ability
+          to apply ethical digital behavior in real-life situations.
+        </p>
+      `,
+      references: `
+        <h2>References</h2>
+        <ul>
+          <li>Department of Education (DepEd) – Digital Literacy Materials</li>
+          <li>Common Sense Media – Digital Citizenship Curriculum</li>
+          <li>Ribble, M. (2011). <em>Digital Citizenship in Education</em></li>
+          <li>Google – Online articles and educational resources</li>
+          <li>ChatGPT (OpenAI) – Content assistance and explanation</li>
+          <li>Ma’am Edith Querubin – Subject teacher and academic guidance</li>
+        </ul>
+      `,
+      members: `
+        <h2>Members</h2>
+        <ul>
+          <li>Carl Lawrence Guipo</li>
+          <li>Ismael Nogoy</li>
+          <li>Calvin Klein Lascona</li>
+          <li>Prince Matthew Marasigan</li>
+          <li>Bernz John Navarro</li>
+        </ul>
+      `,
+      questions: `
+        <h2>Questions</h2>
+        <ol>
+          <li>
+            <strong>Why is digital citizenship important for students?</strong>
+            <p>
+              Digital citizenship is important because it teaches students how to
+              use technology responsibly, safely, and respectfully.
+            </p>
+          </li>
+          <li>
+            <strong>How can students practice safe and responsible online behavior?</strong>
+            <p>
+              Students can protect personal information, think before posting,
+              respect others online, and follow digital rules and laws.
+            </p>
+          </li>
+        </ol>
+      `,
+      citizenship: `<h2>Digital Citizenship</h2><p>Responsible and ethical use of technology.</p>`,
+      etiquette: `<h2>Digital Etiquette</h2><p>Respectful and proper online behavior.</p>`,
+      law: `<h2>Digital Law</h2><p>Rules and laws governing online activities.</p>`,
+      rights: `<h2>Digital Rights</h2><p>Freedoms and responsibilities of digital users.</p>`,
+      health: `<h2>Digital Health</h2><p>Maintaining well-being in the digital world.</p>`,
+      security: `<h2>Digital Security</h2><p>Protecting personal data and privacy.</p>`,
+      identity: `<h2>Digital Identity</h2><p>Your online presence and reputation.</p>`,
+      active: `<h2>Active Digital Footprints</h2><p>Information you intentionally share online.</p>`,
+      passive: `<h2>Passive Digital Footprints</h2><p>Data collected without direct action.</p>`
+    };
+
+    content.innerHTML = data[section] || `<p>Select a topic.</p>`;
+  }
+</script>
+
+</body>
+</html>
